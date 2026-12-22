@@ -1,0 +1,4 @@
+interface:
+  display_name: "从案例蒸馏 Skill"
+  short_description: "从原帖、实战经历和纠错对话提取具体判断，用新案例检验生成的技能"
+  default_prompt: "用 $distill-skill 从这份材料提炼一个可以换场景使用的 Skill，保留关键判断依据，并检查在什么情况下不该照搬。"
