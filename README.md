@@ -16,6 +16,7 @@
 | `github-trending-quick-deep-analyzer` | 对 GitHub Trending 或单个仓库做中文深度解读，覆盖价值、特性、证据和试用路径。 |
 | `hackernews-topn-explainer` | 抓取 Hacker News 榜单并输出结构化中文深读。 |
 | `interview-question-bank` | 基于 JD、岗位方向或技术主题，结合公开招聘信息生成高频面试题库。 |
+| `math-from-questions` | 从现实困惑或抽象说法出发，通过亲手推导、检验与修正数学模型做非应试数学建模讲解。 |
 | `post-deep-dive-analyst` | 把社交媒体帖子及评论区扩展成高信息密度的长文分析。 |
 | `product-launch-analysis` | 对产品做立项前分析，覆盖需求、竞品、商业价值、风险与验证计划。 |
 | `repo-architecture-analyst` | 从本地代码仓库中提炼系统场景、技术挑战与对应解决方案。 |

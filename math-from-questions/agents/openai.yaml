@@ -1,0 +1,4 @@
+interface:
+  display_name: "从问题里学数学建模"
+  short_description: "从现实困惑出发，亲手推导数学关系，看清结论在什么条件下会改变"
+  default_prompt: "用 $math-from-questions 带我推导，为什么平均每十分钟一班的公交车，我随机到站时平均可能要等十分钟？"
